@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE etudiants SYSTEM "pr.dtd">
+<etudiants>
+    <etudiant ide="e1">
+        <nom>sifr</nom>
+        <date_naissance>
+            2025
+        </date_naissance>
+    </etudiant>
+    <etudiant ide="e2">
+        <nom>harba</nom>
+        <date_naissance>
+            2024
+        </date_naissance>
+    </etudiant>
+
+    <chef reference="e1 e2"/>
+
+</etudiants>

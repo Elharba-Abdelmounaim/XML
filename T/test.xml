@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE school SYSTEM "TEST.dtd">
+
+
+<school country="Morocco">
+
+
+  <principal>Ahmed Ben Omar</principal>
+
+  <section floor="1">
+
+    <teacher id="t1">Abdelmounaim</teacher>
+    <teacher id="t2">Omar</teacher>
+
+
+    <student id="s1">Ali</student>
+    <student id="s2">imad</student>
+
+    <assignment teacher_ref="t1" student_refs="s1 s2"/>
+    <assignment teacher_ref="t2" student_refs="s1"/>
+  </section>
+
+  <section floor="2">
+
+    <teacher id="t3">Salah</teacher>
+
+    <student id="s3">simo</student>
+    <student id="s4">Youssef</student>
+
+    <assignment teacher_ref="t3" student_refs="s3 s4"/>
+  </section>
+</school>

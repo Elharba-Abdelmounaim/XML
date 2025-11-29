@@ -1,0 +1,19 @@
+<!ELEMENT school (principal, section+)>
+<!ATTLIST school country CDATA #FIXED "Morocco">
+
+<!ELEMENT principal (#PCDATA)>
+
+<!ELEMENT section (teacher+, student+, assignment*)>
+<!ATTLIST section floor CDATA #IMPLIED>
+
+<!ELEMENT teacher (#PCDATA)>
+<!ATTLIST teacher id ID #REQUIRED>
+
+<!ELEMENT student (#PCDATA)>
+<!ATTLIST student id ID #REQUIRED>
+
+<!ELEMENT assignment EMPTY>
+<!ATTLIST assignment
+    teacher_ref IDREF #REQUIRED
+    student_refs IDREFS #REQUIRED
+>

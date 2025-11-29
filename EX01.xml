@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE library [
+    <!ELEMENT library (book+)>
+    <!ELEMENT book (titre, img)>
+ 
+
+    <!ELEMENT titre (#PCDATA)>
+     <!ELEMENT img EMPTY>
+
+     <!ATTLIST img src CDATA #REQUIRED>
+]>
+<library>
+    <book >
+      <titre>harba</titre>
+      <img src="img"/>
+    </book>
+
+    <book>
+    <titre>harba</titre>
+      <img src="img"/>
+    </book>
+
+
+</library>

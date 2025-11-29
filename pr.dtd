@@ -1,0 +1,11 @@
+<!ELEMENT etudiants (etudiant+, chef)>
+<!ELEMENT etudiant (nom, date_naissance)>
+<!ELEMENT nom (#PCDATA)>
+<!ELEMENT date_naissance (#PCDATA)>
+
+<!ATTLIST etudiant ide ID #REQUIRED>
+
+<!ELEMENT chef EMPTY>
+
+<!ATTLIST chef reference
+ IDREFS #REQUIRED>
